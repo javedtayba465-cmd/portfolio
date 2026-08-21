@@ -1,1 +1,1672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tayyaba Javed | Web Developer & WordPress Developer</title>
+
+    <meta name="description"
+          content="Tayyaba Javed is a web developer from Pakistan specializing in WordPress, JavaScript, Elementor and Bootstrap. Explore her skills, services and web development projects.">
+
+    <meta name="keywords"
+          content="Tayyaba Javed, web developer Pakistan, WordPress developer, JavaScript developer, Elementor developer, Bootstrap developer">
+
+    <meta name="author" content="Tayyaba Javed">
+
+    <meta name="robots" content="index, follow">
+
+    <style>
+
+        /* =========================================================
+           GLOBAL STYLES
+        ========================================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #334155;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        button,
+        input,
+        textarea {
+            font-family: inherit;
+        }
+
+
+        /* =========================================================
+           COLOR VARIABLES
+        ========================================================= */
+
+        :root {
+            --tjv-navy: #0f172a;
+            --tjv-dark-navy: #020617;
+            --tjv-teal: #14b8a6;
+            --tjv-light-teal: #2dd4bf;
+            --tjv-white: #ffffff;
+            --tjv-light: #f8fafc;
+            --tjv-text: #475569;
+            --tjv-border: #e2e8f0;
+        }
+
+
+        /* =========================================================
+           HEADER / NAVIGATION
+        ========================================================= */
+
+        .tjv-main-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(2, 6, 23, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .tjv-navigation-wrap {
+            width: 90%;
+            max-width: 1180px;
+            min-height: 76px;
+            margin: 0 auto;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .tjv-brand-name {
+            color: var(--tjv-white);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 25px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .tjv-brand-name span {
+            color: var(--tjv-teal);
+        }
+
+        .tjv-navigation-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .tjv-navigation-links a {
+            position: relative;
+            color: #cbd5e1;
+            font-size: 14px;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .tjv-navigation-links a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 0;
+            height: 2px;
+            background: var(--tjv-teal);
+            transition: width 0.3s ease;
+        }
+
+        .tjv-navigation-links a:hover {
+            color: var(--tjv-white);
+        }
+
+        .tjv-navigation-links a:hover::after {
+            width: 100%;
+        }
+
+
+        /* =========================================================
+           GENERAL SECTION
+        ========================================================= */
+
+        .tjv-section-container {
+            width: 90%;
+            max-width: 1180px;
+            margin: 0 auto;
+        }
+
+        .tjv-section-heading {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .tjv-section-heading h2 {
+            display: inline-block;
+
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 42px;
+            line-height: 1.2;
+            font-weight: 700;
+
+            background: linear-gradient(
+                90deg,
+                var(--tjv-navy),
+                var(--tjv-teal)
+            );
+
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .tjv-section-heading p {
+            max-width: 650px;
+            margin: 15px auto 0;
+            color: var(--tjv-text);
+            font-size: 16px;
+        }
+
+
+        /* =========================================================
+           HERO / HOME
+        ========================================================= */
+
+        .tjv-home-section {
+            min-height: 100vh;
+            padding: 150px 0 90px;
+
+            background:
+                radial-gradient(
+                    circle at 85% 20%,
+                    rgba(20,184,166,0.15),
+                    transparent 35%
+                ),
+                linear-gradient(
+                    135deg,
+                    #020617 0%,
+                    #0f172a 65%,
+                    #102f38 100%
+                );
+
+            display: flex;
+            align-items: center;
+        }
+
+        .tjv-home-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            align-items: center;
+            gap: 80px;
+        }
+
+        .tjv-home-small-title {
+            display: inline-block;
+            margin-bottom: 18px;
+
+            color: var(--tjv-light-teal);
+            font-size: 16px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .tjv-home-content h1 {
+            max-width: 700px;
+
+            color: var(--tjv-white);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(45px, 6vw, 72px);
+            line-height: 1.08;
+            font-weight: 700;
+        }
+
+        .tjv-home-content h1 span {
+            color: var(--tjv-teal);
+        }
+
+        .tjv-home-role {
+            margin-top: 22px;
+
+            color: #cbd5e1;
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        .tjv-home-description {
+            max-width: 650px;
+            margin-top: 20px;
+
+            color: #94a3b8;
+            font-size: 17px;
+        }
+
+        .tjv-home-buttons {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 35px;
+        }
+
+        .tjv-primary-button,
+        .tjv-secondary-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            min-height: 50px;
+            padding: 0 28px;
+
+            border-radius: 7px;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background 0.3s ease;
+        }
+
+        .tjv-primary-button {
+            background: var(--tjv-teal);
+            color: var(--tjv-dark-navy);
+        }
+
+        .tjv-secondary-button {
+            border: 1px solid #475569;
+            color: var(--tjv-white);
+        }
+
+        .tjv-primary-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(20,184,166,0.3);
+        }
+
+        .tjv-secondary-button:hover {
+            background: rgba(255,255,255,0.08);
+            transform: translateY(-3px);
+        }
+
+
+        /* HERO IMAGE */
+
+        .tjv-home-image-area {
+            display: flex;
+            justify-content: center;
+        }
+
+        .tjv-profile-image-frame {
+            position: relative;
+            width: min(390px, 100%);
+        }
+
+        .tjv-profile-image-frame::before {
+            content: "";
+            position: absolute;
+            top: 20px;
+            right: -20px;
+            bottom: -20px;
+            left: 20px;
+
+            border: 2px solid var(--tjv-teal);
+            border-radius: 20px;
+        }
+
+        .tjv-profile-image {
+            position: relative;
+            z-index: 2;
+
+            width: 100%;
+            aspect-ratio: 4 / 5;
+            object-fit: cover;
+
+            border-radius: 20px;
+            border: 7px solid #1e293b;
+        }
+
+
+        /* =========================================================
+           ABOUT
+        ========================================================= */
+
+        .tjv-about-section {
+            padding: 110px 0;
+            background: var(--tjv-white);
+        }
+
+        .tjv-about-grid {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .tjv-about-image {
+            width: 100%;
+            max-width: 420px;
+            margin: 0 auto;
+
+            border-radius: 18px;
+            box-shadow: 0 20px 50px rgba(15,23,42,0.12);
+        }
+
+        .tjv-about-content h2 {
+            margin-bottom: 20px;
+
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 40px;
+            line-height: 1.2;
+            font-weight: 700;
+
+            background: linear-gradient(
+                90deg,
+                var(--tjv-navy),
+                var(--tjv-teal)
+            );
+
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .tjv-about-content p {
+            margin-bottom: 18px;
+            color: var(--tjv-text);
+            font-size: 16px;
+        }
+
+        .tjv-about-location {
+            display: inline-flex;
+            margin-top: 12px;
+            padding: 9px 16px;
+
+            border-radius: 30px;
+            background: #ecfdf5;
+            color: #0f766e;
+
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+
+        /* =========================================================
+           SKILLS
+        ========================================================= */
+
+        .tjv-skills-section {
+            padding: 110px 0;
+            background: var(--tjv-light);
+        }
+
+        .tjv-skills-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+        }
+
+        .tjv-skill-card {
+            padding: 30px 20px;
+
+            background: var(--tjv-white);
+            border: 1px solid var(--tjv-border);
+            border-radius: 12px;
+
+            text-align: center;
+
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+        }
+
+        .tjv-skill-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(20,184,166,0.5);
+            box-shadow: 0 18px 40px rgba(15,23,42,0.10);
+        }
+
+        .tjv-skill-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 18px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 50%;
+            background: #ccfbf1;
+            color: #0f766e;
+
+            font-size: 22px;
+            font-weight: 800;
+        }
+
+        .tjv-skill-card h3 {
+            margin-bottom: 8px;
+
+            color: var(--tjv-navy);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 19px;
+        }
+
+        .tjv-skill-card p {
+            color: var(--tjv-text);
+            font-size: 13px;
+        }
+
+
+        /* =========================================================
+           SERVICES
+        ========================================================= */
+
+        .tjv-services-section {
+            padding: 110px 0;
+            background: var(--tjv-white);
+        }
+
+        .tjv-services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .tjv-service-card {
+            padding: 35px;
+
+            background: #ffffff;
+            border: 1px solid var(--tjv-border);
+            border-radius: 14px;
+
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .tjv-service-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 18px 45px rgba(15,23,42,0.10);
+        }
+
+        .tjv-service-number {
+            color: var(--tjv-teal);
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .tjv-service-card h3 {
+            margin: 12px 0;
+
+            color: var(--tjv-navy);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 23px;
+        }
+
+        .tjv-service-card p {
+            color: var(--tjv-text);
+            font-size: 15px;
+        }
+
+
+        /* =========================================================
+           PROJECTS
+        ========================================================= */
+
+        .tjv-projects-section {
+            padding: 110px 0;
+            background: var(--tjv-light);
+        }
+
+        .tjv-projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .tjv-project-card {
+            overflow: hidden;
+
+            background: var(--tjv-white);
+            border: 1px solid var(--tjv-border);
+            border-radius: 14px;
+
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .tjv-project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 45px rgba(15,23,42,0.12);
+        }
+
+        .tjv-project-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .tjv-project-content {
+            padding: 28px;
+        }
+
+        .tjv-project-content h3 {
+            margin-bottom: 10px;
+
+            color: var(--tjv-navy);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 22px;
+        }
+
+        .tjv-project-content p {
+            margin-bottom: 20px;
+            color: var(--tjv-text);
+            font-size: 14px;
+        }
+
+        .tjv-project-link {
+            color: #0f766e;
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .tjv-project-link:hover {
+            color: var(--tjv-teal);
+        }
+
+
+        /* =========================================================
+           CONTACT
+        ========================================================= */
+
+        .tjv-contact-section {
+            padding: 110px 0;
+            background: var(--tjv-navy);
+        }
+
+        .tjv-contact-section .tjv-section-heading h2 {
+            background: linear-gradient(
+                90deg,
+                #ffffff,
+                var(--tjv-light-teal)
+            );
+
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .tjv-contact-section .tjv-section-heading p {
+            color: #94a3b8;
+        }
+
+        .tjv-contact-grid {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .tjv-contact-information h3 {
+            margin-bottom: 15px;
+
+            color: var(--tjv-white);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 28px;
+        }
+
+        .tjv-contact-information > p {
+            margin-bottom: 30px;
+            color: #94a3b8;
+        }
+
+        .tjv-contact-detail {
+            margin-bottom: 20px;
+        }
+
+        .tjv-contact-detail strong {
+            display: block;
+            margin-bottom: 3px;
+            color: var(--tjv-teal);
+            font-size: 14px;
+        }
+
+        .tjv-contact-detail span {
+            color: #cbd5e1;
+            font-size: 15px;
+        }
+
+        .tjv-contact-form {
+            padding: 38px;
+
+            background: var(--tjv-white);
+            border-radius: 14px;
+        }
+
+        .tjv-contact-form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .tjv-form-field-full {
+            grid-column: 1 / -1;
+        }
+
+        .tjv-form-label {
+            display: block;
+            margin-bottom: 7px;
+
+            color: var(--tjv-navy);
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .tjv-form-input,
+        .tjv-form-textarea {
+            width: 100%;
+
+            border: 1px solid var(--tjv-border);
+            border-radius: 7px;
+
+            padding: 13px 15px;
+
+            outline: none;
+
+            color: var(--tjv-navy);
+            background: #f8fafc;
+
+            font-size: 14px;
+
+            transition:
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .tjv-form-input {
+            height: 48px;
+        }
+
+        .tjv-form-textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .tjv-form-input:focus,
+        .tjv-form-textarea:focus {
+            border-color: var(--tjv-teal);
+            box-shadow: 0 0 0 3px rgba(20,184,166,0.12);
+        }
+
+        .tjv-form-submit {
+            width: 100%;
+            min-height: 50px;
+            margin-top: 22px;
+
+            border: 0;
+            border-radius: 7px;
+
+            background: var(--tjv-teal);
+            color: var(--tjv-dark-navy);
+
+            font-size: 14px;
+            font-weight: 800;
+
+            cursor: pointer;
+
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .tjv-form-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(20,184,166,0.30);
+        }
+
+
+        /* =========================================================
+           FOOTER
+        ========================================================= */
+
+        .tjv-main-footer {
+            padding: 28px 20px;
+            background: var(--tjv-dark-navy);
+            text-align: center;
+        }
+
+        .tjv-main-footer p {
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        .tjv-main-footer strong {
+            color: var(--tjv-teal);
+        }
+
+
+        /* =========================================================
+           TABLET
+        ========================================================= */
+
+        @media (max-width: 1000px) {
+
+            .tjv-navigation-wrap {
+                width: 94%;
+            }
+
+            .tjv-navigation-links {
+                gap: 18px;
+            }
+
+            .tjv-home-grid {
+                grid-template-columns: 1fr;
+                gap: 60px;
+            }
+
+            .tjv-home-content {
+                text-align: center;
+            }
+
+            .tjv-home-description {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .tjv-home-buttons {
+                justify-content: center;
+            }
+
+            .tjv-profile-image-frame {
+                max-width: 330px;
+            }
+
+            .tjv-about-grid {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .tjv-skills-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .tjv-services-grid,
+            .tjv-projects-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .tjv-contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+
+        /* =========================================================
+           MOBILE
+        ========================================================= */
+
+        @media (max-width: 700px) {
+
+            html {
+                scroll-padding-top: 120px;
+            }
+
+            .tjv-main-header {
+                position: static;
+            }
+
+            .tjv-navigation-wrap {
+                padding: 18px 0;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .tjv-navigation-links {
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 14px 20px;
+            }
+
+            .tjv-navigation-links a {
+                font-size: 13px;
+            }
+
+            .tjv-home-section {
+                padding: 70px 0;
+            }
+
+            .tjv-home-content h1 {
+                font-size: 45px;
+            }
+
+            .tjv-home-role {
+                font-size: 18px;
+            }
+
+            .tjv-home-description {
+                font-size: 15px;
+            }
+
+            .tjv-section-heading h2 {
+                font-size: 34px;
+            }
+
+            .tjv-about-section,
+            .tjv-skills-section,
+            .tjv-services-section,
+            .tjv-projects-section,
+            .tjv-contact-section {
+                padding: 75px 0;
+            }
+
+            .tjv-skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .tjv-services-grid,
+            .tjv-projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tjv-contact-form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tjv-form-field-full {
+                grid-column: auto;
+            }
+
+            .tjv-contact-form {
+                padding: 25px 20px;
+            }
+        }
+
+
+        /* =========================================================
+           SMALL PHONES
+        ========================================================= */
+
+        @media (max-width: 430px) {
+
+            .tjv-section-container {
+                width: 92%;
+            }
+
+            .tjv-navigation-links {
+                gap: 10px 14px;
+            }
+
+            .tjv-home-content h1 {
+                font-size: 38px;
+            }
+
+            .tjv-home-buttons {
+                flex-direction: column;
+            }
+
+            .tjv-primary-button,
+            .tjv-secondary-button {
+                width: 100%;
+            }
+
+            .tjv-skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tjv-profile-image-frame::before {
+                right: -10px;
+                left: 10px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         HEADER
+    ========================================================== -->
+
+    <header class="tjv-main-header">
+
+        <nav class="tjv-navigation-wrap" aria-label="Main navigation">
+
+            <a href="#home" class="tjv-brand-name">
+                Tayyaba<span>.</span>
+            </a>
+
+            <ul class="tjv-navigation-links">
+
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+                <li>
+                    <a href="#skills">Skills</a>
+                </li>
+
+                <li>
+                    <a href="#services">Services</a>
+                </li>
+
+                <li>
+                    <a href="#projects">Projects</a>
+                </li>
+
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- =====================================================
+             HOME
+        ====================================================== -->
+
+        <section id="home" class="tjv-home-section">
+
+            <div class="tjv-section-container">
+
+                <div class="tjv-home-grid">
+
+                    <div class="tjv-home-content">
+
+                        <span class="tjv-home-small-title">
+                            Web Developer · Pakistan
+                        </span>
+
+                        <h1>
+                            Hi, I'm <span>Tayyaba Javed</span>
+                        </h1>
+
+                        <p class="tjv-home-role">
+                            Web Developer & WordPress Developer
+                        </p>
+
+                        <p class="tjv-home-description">
+                            I create modern, responsive and user-friendly
+                            websites using WordPress, JavaScript, Elementor
+                            and Bootstrap. I focus on clean design,
+                            responsive layouts and websites that provide a
+                            great experience across all devices.
+                        </p>
+
+                        <div class="tjv-home-buttons">
+
+                            <a href="#projects" class="tjv-primary-button">
+                                View My Projects
+                            </a>
+
+                            <a href="#contact" class="tjv-secondary-button">
+                                Contact Me
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="tjv-home-image-area">
+
+                        <div class="tjv-profile-image-frame">
+
+                            <!-- Replace this image with your own photo -->
+                            <img
+                                class="tjv-profile-image"
+                                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=85"
+                                alt="Tayyaba Javed - Web Developer"
+                                loading="eager"
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             ABOUT
+        ====================================================== -->
+
+        <section id="about" class="tjv-about-section">
+
+            <div class="tjv-section-container">
+
+                <div class="tjv-about-grid">
+
+                    <div>
+
+                        <!-- Replace with your own picture -->
+                        <img
+                            class="tjv-about-image"
+                            src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=85"
+                            alt="Web development workspace"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="tjv-about-content">
+
+                        <h2>
+                            About Me
+                        </h2>
+
+                        <p>
+                            I'm Tayyaba Javed, a web developer based in
+                            Pakistan. I enjoy creating websites that are
+                            visually appealing, responsive and easy to use.
+                        </p>
+
+                        <p>
+                            My work focuses on WordPress development,
+                            Elementor page building, JavaScript and
+                            Bootstrap. I can turn ideas and designs into
+                            functional websites that work smoothly on
+                            desktop, tablet and mobile devices.
+                        </p>
+
+                        <p>
+                            I am continuously improving my development
+                            skills and exploring better ways to create
+                            professional websites for businesses,
+                            organizations and personal brands.
+                        </p>
+
+                        <span class="tjv-about-location">
+                            📍 Pakistan
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             SKILLS
+        ====================================================== -->
+
+        <section id="skills" class="tjv-skills-section">
+
+            <div class="tjv-section-container">
+
+                <div class="tjv-section-heading">
+
+                    <h2>My Skills</h2>
+
+                    <p>
+                        Technologies and tools I use to create modern,
+                        responsive and professional websites.
+                    </p>
+
+                </div>
+
+
+                <div class="tjv-skills-grid">
+
+                    <article class="tjv-skill-card">
+
+                        <div class="tjv-skill-icon">
+                            WP
+                        </div>
+
+                        <h3>WordPress</h3>
+
+                        <p>
+                            WordPress websites, customization and
+                            responsive layouts.
+                        </p>
+
+                    </article>
+
+
+                    <article class="tjv-skill-card">
+
+                        <div class="tjv-skill-icon">
+                            JS
+                        </div>
+
+                        <h3>JavaScript</h3>
+
+                        <p>
+                            Interactive website features and
+                            front-end functionality.
+                        </p>
+
+                    </article>
+
+
+                    <article class="tjv-skill-card">
+
+                        <div class="tjv-skill-icon">
+                            E
+                        </div>
+
+                        <h3>Elementor</h3>
+
+                        <p>
+                            Professional page layouts and WordPress
+                            website building.
+                        </p>
+
+                    </article>
+
+
+                    <article class="tjv-skill-card">
+
+                        <div class="tjv-skill-icon">
+                            B
+                        </div>
+
+                        <h3>Bootstrap</h3>
+
+                        <p>
+                            Responsive and mobile-friendly website
+                            interfaces.
+                        </p>
+
+                    </article>
+
+
+                    <article class="tjv-skill-card">
+
+                        <div class="tjv-skill-icon">
+                            &lt;/&gt;
+                        </div>
+
+                        <h3>HTML & CSS</h3>
+
+                        <p>
+                            Semantic HTML and modern responsive CSS
+                            layouts.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             SERVICES
+        ====================================================== -->
+
+        <section id="services" class="tjv-services-section">
+
+            <div class="tjv-section-container">
+
+                <div class="tjv-section-heading">
+
+                    <h2>What I Do</h2>
+
+                    <p>
+                        Professional web development services tailored
+                        to your project requirements.
+                    </p>
+
+                </div>
+
+
+                <div class="tjv-services-grid">
+
+                    <article class="tjv-service-card">
+
+                        <span class="tjv-service-number">
+                            01
+                        </span>
+
+                        <h3>Web Development</h3>
+
+                        <p>
+                            Responsive and modern websites designed to
+                            work smoothly across desktop, tablet and
+                            mobile devices.
+                        </p>
+
+                    </article>
+
+
+                    <article class="tjv-service-card">
+
+                        <span class="tjv-service-number">
+                            02
+                        </span>
+
+                        <h3>WordPress Development</h3>
+
+                        <p>
+                            Professional WordPress websites,
+                            customization, layouts and content
+                            management solutions.
+                        </p>
+
+                    </article>
+
+
+                    <article class="tjv-service-card">
+
+                        <span class="tjv-service-number">
+                            03
+                        </span>
+
+                        <h3>Elementor Websites</h3>
+
+                        <p>
+                            Clean and attractive Elementor layouts
+                            created for businesses, portfolios and
+                            personal websites.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROJECTS
+        ====================================================== -->
+
+        <section id="projects" class="tjv-projects-section">
+
+            <div class="tjv-section-container">
+
+                <div class="tjv-section-heading">
+
+                    <h2>My Projects</h2>
+
+                    <p>
+                        Here are some examples of projects I have
+                        worked on. Replace the links and images with
+                        your actual projects.
+                    </p>
+
+                </div>
+
+
+                <div class="tjv-projects-grid">
+
+
+                    <!-- PROJECT 1 -->
+
+                    <article class="tjv-project-card">
+
+                        <img
+                            class="tjv-project-image"
+                            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85"
+                            alt="Business website project"
+                            loading="lazy"
+                        >
+
+                        <div class="tjv-project-content">
+
+                            <h3>
+                                Business Website
+                            </h3>
+
+                            <p>
+                                A modern responsive business website
+                                created with a professional layout and
+                                mobile-friendly design.
+                            </p>
+
+                            <!-- Replace # with your project URL -->
+                            <a
+                                href="https://example.com"
+                                class="tjv-project-link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="View Business Website project"
+                            >
+                                View Project →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 2 -->
+
+                    <article class="tjv-project-card">
+
+                        <img
+                            class="tjv-project-image"
+                            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85"
+                            alt="Dashboard website project"
+                            loading="lazy"
+                        >
+
+                        <div class="tjv-project-content">
+
+                            <h3>
+                                Modern Web Project
+                            </h3>
+
+                            <p>
+                                A clean web interface with responsive
+                                sections and an organized user
+                                experience.
+                            </p>
+
+                            <a
+                                href="https://example.com"
+                                class="tjv-project-link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="View Modern Web Project"
+                            >
+                                View Project →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 3 -->
+
+                    <article class="tjv-project-card">
+
+                        <img
+                            class="tjv-project-image"
+                            src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=900&q=85"
+                            alt="Creative website project"
+                            loading="lazy"
+                        >
+
+                        <div class="tjv-project-content">
+
+                            <h3>
+                                Creative Website
+                            </h3>
+
+                            <p>
+                                A visually engaging website designed
+                                with responsive layouts and modern
+                                front-end styling.
+                            </p>
+
+                            <a
+                                href="https://example.com"
+                                class="tjv-project-link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="View Creative Website project"
+                            >
+                                View Project →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             CONTACT
+        ====================================================== -->
+
+        <section id="contact" class="tjv-contact-section">
+
+            <div class="tjv-section-container">
+
+                <div class="tjv-section-heading">
+
+                    <h2>Let's Work Together</h2>
+
+                    <p>
+                        Have a website project in mind? Send me a
+                        message and let's discuss it.
+                    </p>
+
+                </div>
+
+
+                <div class="tjv-contact-grid">
+
+
+                    <!-- CONTACT INFORMATION -->
+
+                    <div class="tjv-contact-information">
+
+                        <h3>
+                            Get In Touch
+                        </h3>
+
+                        <p>
+                            I'm available for web development and
+                            WordPress projects. Feel free to contact
+                            me about your next website.
+                        </p>
+
+
+                        <div class="tjv-contact-detail">
+
+                            <strong>Location</strong>
+
+                            <span>
+                                Pakistan
+                            </span>
+
+                        </div>
+
+
+                        <div class="tjv-contact-detail">
+
+                            <strong>Role</strong>
+
+                            <span>
+                                Web Developer & WordPress Developer
+                            </span>
+
+                        </div>
+
+
+                        <div class="tjv-contact-detail">
+
+                            <strong>Skills</strong>
+
+                            <span>
+                                WordPress · JavaScript · Elementor ·
+                                Bootstrap
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CONTACT FORM -->
+
+                    <div class="tjv-contact-form">
+
+                        <!-- Connect this form to your backend/form service -->
+                        <form action="#" method="post">
+
+                            <div class="tjv-contact-form-grid">
+
+
+                                <div>
+
+                                    <label
+                                        class="tjv-form-label"
+                                        for="tjv-client-name"
+                                    >
+                                        Your Name
+                                    </label>
+
+                                    <input
+                                        class="tjv-form-input"
+                                        type="text"
+                                        id="tjv-client-name"
+                                        name="name"
+                                        placeholder="Enter your name"
+                                        autocomplete="name"
+                                        required
+                                    >
+
+                                </div>
+
+
+                                <div>
+
+                                    <label
+                                        class="tjv-form-label"
+                                        for="tjv-client-email"
+                                    >
+                                        Email Address
+                                    </label>
+
+                                    <input
+                                        class="tjv-form-input"
+                                        type="email"
+                                        id="tjv-client-email"
+                                        name="email"
+                                        placeholder="Enter your email"
+                                        autocomplete="email"
+                                        required
+                                    >
+
+                                </div>
+
+
+                                <div class="tjv-form-field-full">
+
+                                    <label
+                                        class="tjv-form-label"
+                                        for="tjv-client-subject"
+                                    >
+                                        Subject
+                                    </label>
+
+                                    <input
+                                        class="tjv-form-input"
+                                        type="text"
+                                        id="tjv-client-subject"
+                                        name="subject"
+                                        placeholder="What would you like to discuss?"
+                                    >
+
+                                </div>
+
+
+                                <div class="tjv-form-field-full">
+
+                                    <label
+                                        class="tjv-form-label"
+                                        for="tjv-client-message"
+                                    >
+                                        Message
+                                    </label>
+
+                                    <textarea
+                                        class="tjv-form-textarea"
+                                        id="tjv-client-message"
+                                        name="message"
+                                        placeholder="Tell me about your project..."
+                                        required
+                                    ></textarea>
+
+                                </div>
+
+
+                            </div>
+
+
+                            <button
+                                class="tjv-form-submit"
+                                type="submit"
+                            >
+                                Send Message
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================================
+         FOOTER
+    ========================================================== -->
+
+    <footer class="tjv-main-footer">
+
+        <p>
+            © 2026 <strong>Tayyaba Javed</strong>.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+</html>
